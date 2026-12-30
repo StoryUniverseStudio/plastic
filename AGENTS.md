@@ -1,6 +1,6 @@
 # Plastic: notes for AI agents
 
-Moulded plastic for Blender and Cycles in white, grey and black: glossy, textured and soft, with scuffs, dust and yellowing. There are no models here. `README.md` explains it to people. This file covers what you need to use or change it.
+Moulded plastic for Blender and Cycles in white, grey, black and bright colours: glossy, textured and soft, with scuffs, dust and yellowing. There are no models here. `README.md` explains it to people. This file covers what you need to use or change it.
 
 ## Use it from Python
 
@@ -8,13 +8,13 @@ Moulded plastic for Blender and Cycles in white, grey and black: glossy, texture
 import bpy
 
 with bpy.data.libraries.load("Plastic.blend", link=True, relative=False) as (src, dst):
-    dst.materials = ['White plastic', 'White textured plastic', 'White soft plastic', 'Grey plastic', 'Grey soft plastic', 'Black plastic', 'Black textured plastic', 'Black soft plastic']
+    dst.materials = ['White plastic', 'White textured plastic', 'White soft plastic', 'Grey plastic', 'Grey soft plastic', 'Black plastic', 'Black textured plastic', 'Black soft plastic', 'Silver plastic', 'Red plastic', 'Blue plastic', 'Green plastic', 'Yellow plastic', 'Bright yellow plastic', 'Bright pink plastic', 'Bright green plastic', 'Pink rubber']
 material = dst.materials[0]
 ```
 
 ## What to rely on
 
-- **Materials:** **White plastic**, **White textured plastic**, **White soft plastic**, **Grey plastic**, **Grey soft plastic**, **Black plastic**, **Black textured plastic**, **Black soft plastic**.
+- **Materials:** **White plastic**, **White textured plastic**, **White soft plastic**, **Grey plastic**, **Grey soft plastic**, **Black plastic**, **Black textured plastic**, **Black soft plastic**, **Silver plastic**, **Red plastic**, **Blue plastic**, **Green plastic**, **Yellow plastic**, **Bright yellow plastic**, **Bright pink plastic**, **Bright green plastic**, **Pink rubber**.
 - **UVs:** `UVMap`, where 1 unit is 1 metre.
 - **Optional point attributes, 0 to 1:** `wear`, `cavity`, `grime`.
 - **There's no damp setting,** so `damp` does nothing here.

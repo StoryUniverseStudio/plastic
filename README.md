@@ -1,6 +1,6 @@
 # Plastic
 
-Moulded plastic for Blender and Cycles in white, grey and black: glossy, textured and soft, with scuffs, dust and yellowing.
+Moulded plastic for Blender and Cycles in white, grey, black and bright colours: glossy, textured and soft, with scuffs, dust and yellowing.
 
 This repository has materials only, with no models.
 
@@ -21,6 +21,9 @@ This repository has materials only, with no models.
 | **White plastic**, **Grey plastic**, **Black plastic** | Smooth and glossy |
 | **White textured plastic**, **Black textured plastic** | A fine moulded grain, as on appliance linings and casings |
 | **White**, **Grey** and **Black soft plastic** | Duller and rubbery, for seals, cords and feet |
+| **Silver**, **Red**, **Blue**, **Green** and **Yellow plastic** | Smooth and glossy, for pens, toys and electronics |
+| **Bright yellow**, **Bright pink** and **Bright green plastic** | As on highlighter pens |
+| **Pink rubber** | Erasers |
 
 2. Your model needs a UV map called `UVMap`, where 1 unit is 1 metre.
 
@@ -72,4 +75,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** added nine colours. The others are the same
 - **1.0.0:** first version

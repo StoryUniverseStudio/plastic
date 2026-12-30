@@ -13,7 +13,16 @@ LOOKS = {'White plastic': ((.760, .755, .730), .62, 0., 0.),
          'Black textured plastic': ((.016, .016, .017), .28, 1., 0.),
          'White soft plastic': ((.700, .695, .670), .30, 0., 1.),
          'Grey soft plastic': ((.260, .260, .255), .28, 0., 1.),
-         'Black soft plastic': ((.015, .015, .016), .22, 0., 1.)}
+         'Black soft plastic': ((.015, .015, .016), .22, 0., 1.),
+         'Silver plastic': ((.420, .425, .430), .55, 0., 0.),
+         'Red plastic': ((.480, .016, .012), .62, 0., 0.),
+         'Blue plastic': ((.012, .050, .300), .62, 0., 0.),
+         'Green plastic': ((.012, .160, .060), .62, 0., 0.),
+         'Yellow plastic': ((.780, .480, .015), .62, 0., 0.),
+         'Bright yellow plastic': ((.850, .900, .020), .62, 0., 0.),
+         'Bright pink plastic': ((.900, .070, .330), .62, 0., 0.),
+         'Bright green plastic': ((.180, .820, .060), .62, 0., 0.),
+         'Pink rubber': ((.640, .220, .200), .12, .3, 1.)}
 ATTRIBUTES = ('wear', 'cavity', 'grime')
 SIZES = ()
 SETTINGS = (('Colour', 'Color', (.76, .755, .73, 1)), ('Shine', 'Float', .6), ('Moulded texture', 'Float', 0.), ('Softness', 'Float', 0.), ('Yellowing', 'Float', .12), ('Scuffs', 'Float', .35), ('Dust', 'Float', .15))
