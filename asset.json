@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "plastic",
+  "title": "Plastic",
+  "description": "Moulded plastic for Blender and Cycles in white, grey and black: glossy, textured and soft, with scuffs, dust and yellowing.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/plastic",
+  "tags": [
+    "appliance",
+    "modern",
+    "plastic",
+    "rubber",
+    "vinyl",
+    "white"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}
