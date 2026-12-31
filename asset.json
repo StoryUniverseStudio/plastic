@@ -1,23 +1,35 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "plastic",
   "title": "Plastic",
   "description": "Moulded plastic for Blender and Cycles in white, grey, black and bright colours: glossy, textured and soft, with scuffs, dust and yellowing.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/plastic",
-  "tags": [
-    "appliance",
-    "modern",
-    "plastic",
-    "rubber",
-    "vinyl",
-    "white"
-  ],
+  "tags": ["appliance", "modern", "plastic", "rubber", "vinyl", "white"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Black plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Black soft plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Black textured plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Blue plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Bright green plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Bright pink plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Bright yellow plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Green plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Grey plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Grey soft plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Pink rubber", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Red plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Silver plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "White plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "White soft plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "White textured plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Yellow plastic", "kind": "material", "file": "Plastic.blend", "attributes": ["cavity", "grime", "wear"]}
+    ]
   }
 }
